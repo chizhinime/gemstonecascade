@@ -1,0 +1,19 @@
+{
+  "name": "Gemstone Cascade",
+  "short_name": "Gemstone Cascade",
+  "description": "Match three or more candies to clear stages and chain cascades.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#26123f",
+  "theme_color": "#26123f",
+  "icons": [
+    {
+      "src": "assets/sprites/candy_prism.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
